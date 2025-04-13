@@ -1,4 +1,4 @@
-- [ClassDiagram](./ClassDiagram.md)
-- [Vector](./Vector.md)
-- [Flow](./Flow.md)
+- [ClassDiagram](https://github.com/QWERTOP18/MINIRT/wiki/ClassDiagram)
+- [Vector](https://github.com/QWERTOP18/MINIRT/wiki/Vector)
+- [Flow](https://github.com/QWERTOP18/MINIRT/wiki/Flow)
 - [README](https://github.com/QWERTOP18/MINIRT/)
