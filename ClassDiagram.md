@@ -26,16 +26,27 @@ class t_sphere {
   +radius: double
 }
 class t_plane {
-  +...
+  +t_unit_vec	normal;
+	+t_pos_vec	pos;
 }
 class t_cylinder {
-  +...
+  +t_pos_vec	center;
+	+double		radius;
+	+t_unit_vec	normal;
+	+double		height;
 }
 class t_triangle {
-  +...
+  +t_pos_vec	p0;
+	+t_pos_vec	p1;
+	+t_pos_vec	p2;
+	+t_unit_vec	normal;
 }
 class t_cone {
-  +...
+  +	t_pos_vec	vertex;
+	+t_vec		normal;
+	+double		angle;
+	+double		height;
+	+double		radius;
 }
 class t_ellipsoid {
   +...
@@ -76,7 +87,6 @@ class Light {
   +deinit()
 }
 class Ambient {
-  +double intensity
   +t_scaled_col color
 }
 
@@ -110,12 +120,17 @@ t_pixel --> t_intersect
 
 %% マテリアル
 class t_material {
-  +color: t_scaled_col
-  +gloss: double
-  +kDif: double
-  +kSpec: double
-  +checker: ref
-  +bump: ref
+	+t_scaled_col	color;
+	+double			gloss;
+	+double			k_specular;
+	+double			k_diffuse;
+	+int				checker;
+	+bool			mirror;
+	+char			*bump;
+  // file info
+  +int				line;
+	+char			*name;
+	+char			description[256];
 }
 
 
