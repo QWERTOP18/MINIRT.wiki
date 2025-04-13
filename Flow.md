@@ -45,7 +45,7 @@ sequenceDiagram
 
 ```mermaid
 flowchart TD
-    A["update_pixel(ray)"] --> B["determine_target(ray, objs)"]
+    A["update_pixel"] --> B["determine_target(ray, objs)"]
     B -->|No intersection| C["Return BackGround Color"]
     B -->|Intersection found| D["intersect_dispatcher(ray, obj)"]
     D --> E["Loop over lights"]
