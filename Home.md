@@ -1,5 +1,6 @@
 - [ClassDiagram](https://github.com/QWERTOP18/MINIRT/wiki/ClassDiagram)
 - [Vector](https://github.com/QWERTOP18/MINIRT/wiki/Vector)
+- [Solution](https://github.com/QWERTOP18/MINIRT/wiki/Solution)
 - [Flow](https://github.com/QWERTOP18/MINIRT/wiki/Flow)
 - [Parse](https://github.com/QWERTOP18/MINIRT/wiki/Parse)
 - [log](https://github.com/QWERTOP18/MINIRT/wiki/log)
